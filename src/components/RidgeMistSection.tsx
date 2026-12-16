@@ -37,7 +37,7 @@ export function RidgeMistSection() {
               className="w-full h-full object-cover"
             />
           </motion.div>
-          <div className="absolute inset-0 bg-gradient-to-r from-[#060a08]/85 via-[#060a08]/45 to-[#060a08]/25" />
+          <div className="absolute inset-0 bg-linear-to-r from-[#060a08]/85 via-[#060a08]/45 to-[#060a08]/25" />
         </div>
 
         <div className="relative z-10 w-[min(1240px,90vw)] mx-auto">

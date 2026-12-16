@@ -50,7 +50,7 @@ export function Preloader() {
           initial={{ y: 0 }}
           exit={{ y: '-100%' }}
           transition={{ duration: 0.85, ease: [0.76, 0, 0.24, 1] }}
-          className="fixed inset-0 z-[100] bg-[#060a08] grid place-items-center"
+          className="fixed inset-0 z-100 bg-[#060a08] grid place-items-center"
         >
           <div className="w-[min(320px,80vw)] text-center">
             <div className="font-mono text-[11px] tracking-[0.28em] text-[#cfa876] mb-3">
@@ -62,7 +62,7 @@ export function Preloader() {
             </div>
             <div className="w-full h-px bg-white/15 overflow-hidden mb-6">
               <motion.div
-                className="h-full bg-gradient-to-r from-[#3e6b52] to-[#cfa876]"
+                className="h-full bg-linear-to-r from-[#3e6b52] to-[#cfa876]"
                 animate={{ width: `${progress * 100}%` }}
                 transition={{ duration: 0.3 }}
               />

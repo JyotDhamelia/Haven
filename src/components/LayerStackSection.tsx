@@ -62,7 +62,7 @@ export function LayerStackSection() {
             Toggle between the unified sanctuary panorama and an interactive 3D exploded stack of the mountain, mist, architectural, and forest planes.
           </p>
 
-          <div className="inline-flex gap-1.5 p-1.5 rounded-full bg-white/[0.04] border border-white/10 mt-8">
+          <div className="inline-flex gap-1.5 p-1.5 rounded-full bg-white/4 border border-white/10 mt-8">
             <button
               onClick={() => setExploded(true)}
               className={`px-5 py-2 rounded-full text-xs md:text-sm transition-all cursor-pointer ${
@@ -86,7 +86,7 @@ export function LayerStackSection() {
           </div>
         </div>
 
-        <div className="mt-12 sm:mt-16 perspective-1600 flex justify-center items-center min-h-[260px] sm:min-h-[380px] md:min-h-[520px]">
+        <div className="mt-12 sm:mt-16 perspective-1600 flex justify-center items-center min-h-65 sm:min-h-95 md:min-h-130">
           <motion.div
             animate={{
               rotateX: exploded ? 20 : 0,

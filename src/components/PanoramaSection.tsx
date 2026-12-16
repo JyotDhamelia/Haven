@@ -24,7 +24,7 @@ export function PanoramaSection({ onOpenReserve }: PanoramaSectionProps) {
     >
       <motion.div
         style={{ y: bgY, scale: bgScale }}
-        className="absolute -inset-[6%] w-[112%] h-[112%] will-change-transform"
+        className="absolute inset-[-6%] w-[112%] h-[112%] will-change-transform"
       >
         <img
           src="/images/master.png"
@@ -35,7 +35,7 @@ export function PanoramaSection({ onOpenReserve }: PanoramaSectionProps) {
       </motion.div>
 
       <div className="relative z-10 w-[min(1240px,90vw)] mx-auto">
-        <div className="max-w-[650px]">
+        <div className="max-w-162.5">
           <span className="font-mono text-xs tracking-[0.26em] text-[#cfa876] block mb-4">
             04 // ARRIVAL
           </span>

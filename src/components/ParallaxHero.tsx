@@ -154,7 +154,7 @@ export function ParallaxHero() {
         {/* Layer 0: Deepest Snow-Capped Peaks */}
         <motion.div
           style={{ y: peaksY, scale: peaksScale, x: ptrPeaksX }}
-          className="absolute -inset-[10%] w-[120%] h-[120%] z-[1] pointer-events-none will-change-transform"
+          className="absolute inset-[-10%] w-[120%] h-[120%] z-1 pointer-events-none will-change-transform"
         >
           <motion.img
             style={{ y: ptrPeaksY }}
@@ -168,7 +168,7 @@ export function ParallaxHero() {
         {/* Layer 1: Afternoon Valley Mist (scroll-revealed) */}
         <motion.div
           style={{ opacity: mistOpacity, scale: mistScale }}
-          className="absolute -inset-[10%] w-[120%] h-[120%] z-[2] mix-blend-screen pointer-events-none will-change-transform"
+          className="absolute inset-[-10%] w-[120%] h-[120%] z-2 mix-blend-screen pointer-events-none will-change-transform"
         >
           <img
             src="/images/ridge-mist.png"
@@ -180,13 +180,13 @@ export function ParallaxHero() {
         {/* Atmospheric Canvas */}
         <canvas
           ref={canvasRef}
-          className="absolute inset-0 w-full h-full z-[3] pointer-events-none"
+          className="absolute inset-0 w-full h-full z-3 pointer-events-none"
         />
 
         {/* Layer 2: Editorial Hero Typography (tucked behind resort & canopy) */}
         <motion.div
           style={{ y: textY, scale: textScale, opacity: textOpacity, x: ptrTextX }}
-          className="absolute top-[16%] sm:top-[13%] md:top-[11%] left-1/2 -translate-x-1/2 z-[10] text-center w-[min(92vw,1100px)] pointer-events-none will-change-transform"
+          className="absolute top-[16%] sm:top-[13%] md:top-[11%] left-1/2 -translate-x-1/2 z-10 text-center w-[min(92vw,1100px)] pointer-events-none will-change-transform"
         >
           <motion.div style={{ y: ptrTextY }}>
             <div className="inline-flex items-center gap-2.5 sm:gap-3.5 font-mono text-[10px] sm:text-[11px] md:text-xs tracking-[0.24em] sm:tracking-[0.34em] text-[#fffcf5]/90 drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)] mb-1.5">
@@ -206,7 +206,7 @@ export function ParallaxHero() {
         {/* Layer 3: Mid-Foreground Cutout — HAVEN Villas & Infinity Pool */}
         <motion.div
           style={{ y: resortY, scale: resortScale, x: ptrResortX }}
-          className="absolute -inset-[8%] w-[116%] h-[116%] z-[20] pointer-events-none will-change-transform drop-shadow-[0_25px_45px_rgba(0,0,0,0.45)]"
+          className="absolute inset-[-8%] w-[116%] h-[116%] z-20 pointer-events-none will-change-transform drop-shadow-[0_25px_45px_rgba(0,0,0,0.45)]"
         >
           <motion.img
             style={{ y: ptrResortY }}
@@ -219,7 +219,7 @@ export function ParallaxHero() {
         {/* Layer 4: Closest Foreground Cutout — Pine Canopy & Mossy Boulders */}
         <motion.div
           style={{ y: canopyY, scale: canopyScale, opacity: canopyOpacity, x: ptrCanopyX }}
-          className="absolute -inset-[8%] w-[116%] h-[116%] z-[30] pointer-events-none will-change-transform drop-shadow-[0_-10px_30px_rgba(0,0,0,0.5)]"
+          className="absolute inset-[-8%] w-[116%] h-[116%] z-30 pointer-events-none will-change-transform drop-shadow-[0_-10px_30px_rgba(0,0,0,0.5)]"
         >
           <motion.img
             style={{ y: ptrCanopyY }}
@@ -230,10 +230,10 @@ export function ParallaxHero() {
         </motion.div>
 
         {/* Bottom Vignette */}
-        <div className="absolute inset-x-0 bottom-0 h-[22vh] z-[35] bg-gradient-to-b from-transparent via-[#060a08]/70 to-[#060a08] pointer-events-none" />
+        <div className="absolute inset-x-0 bottom-0 h-[22vh] z-35 bg-linear-to-b from-transparent via-[#060a08]/70 to-[#060a08] pointer-events-none" />
 
         {/* Compact Bottom HUD */}
-        <div className="absolute inset-x-0 bottom-6 z-[38] px-6 md:px-10 flex items-end justify-between pointer-events-none">
+        <div className="absolute inset-x-0 bottom-6 z-38 px-6 md:px-10 flex items-end justify-between pointer-events-none">
           <div className="hidden sm:flex flex-col gap-1.5 bg-[#060a08]/55 backdrop-blur-md px-4 py-2.5 rounded-xl border border-white/10">
             <div className="font-mono text-[10px] tracking-[0.18em] text-[#cfa876]">
               {phaseLabel}

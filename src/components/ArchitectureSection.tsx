@@ -74,7 +74,7 @@ export function ArchitectureSection() {
                 className={`w-full text-left flex items-start gap-4 p-4 rounded-2xl border transition-all cursor-pointer ${
                   active === idx
                     ? 'bg-[#cfa876]/12 border-[#cfa876]'
-                    : 'bg-white/[0.025] border-white/10 hover:bg-[#cfa876]/[0.07] hover:border-[#cfa876]/40'
+                    : 'bg-white/2.5 border-white/10 hover:bg-[#cfa876]/[0.07] hover:border-[#cfa876]/40'
                 }`}
               >
                 <span className="font-mono text-xs text-[#cfa876] pt-1">{hs.num}</span>
@@ -87,7 +87,7 @@ export function ArchitectureSection() {
           </div>
         </div>
 
-        <div className="relative aspect-[16/10] rounded-3xl overflow-hidden bg-[radial-gradient(circle_at_50%_60%,#15221b_0%,#070b09_80%)] border border-[#cfa876]/25 shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
+        <div className="relative aspect-16/10 rounded-3xl overflow-hidden bg-[radial-gradient(circle_at_50%_60%,#15221b_0%,#070b09_80%)] border border-[#cfa876]/25 shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
           <div
             className="absolute inset-0 pointer-events-none"
             style={{

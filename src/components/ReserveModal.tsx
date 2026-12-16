@@ -29,7 +29,7 @@ export function ReserveModal({ open, onClose }: ReserveModalProps) {
           onClick={(e) => {
             if (e.target === e.currentTarget) onClose();
           }}
-          className="fixed inset-0 z-[90] bg-[#040706]/80 backdrop-blur-xl grid place-items-center p-4"
+          className="fixed inset-0 z-90 bg-[#040706]/80 backdrop-blur-xl grid place-items-center p-4"
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.94, y: 16 }}
@@ -75,7 +75,7 @@ export function ReserveModal({ open, onClose }: ReserveModalProps) {
                     type="date"
                     required
                     defaultValue="2026-12-24"
-                    className="px-3.5 py-2.5 rounded-xl border border-white/15 bg-white/[0.04] text-[#f4f0e8] text-sm"
+                    className="px-3.5 py-2.5 rounded-xl border border-white/15 bg-white/4 text-[#f4f0e8] text-sm"
                   />
                 </div>
                 <div className="flex flex-col gap-1.5">
@@ -88,7 +88,7 @@ export function ReserveModal({ open, onClose }: ReserveModalProps) {
                     max={21}
                     defaultValue={4}
                     required
-                    className="px-3.5 py-2.5 rounded-xl border border-white/15 bg-white/[0.04] text-[#f4f0e8] text-sm"
+                    className="px-3.5 py-2.5 rounded-xl border border-white/15 bg-white/4 text-[#f4f0e8] text-sm"
                   />
                 </div>
               </div>
@@ -101,7 +101,7 @@ export function ReserveModal({ open, onClose }: ReserveModalProps) {
                   type="email"
                   placeholder="you@domain.com"
                   required
-                  className="px-3.5 py-2.5 rounded-xl border border-white/15 bg-white/[0.04] text-[#f4f0e8] text-sm"
+                  className="px-3.5 py-2.5 rounded-xl border border-white/15 bg-white/4 text-[#f4f0e8] text-sm"
                 />
               </div>
 
